@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contacto — La Brasería</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">La Brasería</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html" class="active">Contacto</a>
+    </nav>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <span class="section-tag">Estamos aquí</span>
+    <h1>Reserva tu <em>mesa</em></h1>
+    <p>Escríbenos o llámanos. Estaremos encantados de atenderte.</p>
+  </section>
+
+  <!-- CONTACTO GRID -->
+  <section class="contacto-section">
+
+    <!-- FORMULARIO -->
+    <div class="contacto-form-wrap">
+      <h2>Hacer una <em>reserva</em></h2>
+      <form class="contacto-form" onsubmit="enviarFormulario(event)">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Ej. María García" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" placeholder="tu@email.com" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" placeholder="+34 600 000 000" />
+          </div>
+          <div class="form-group">
+            <label for="personas">Número de personas</label>
+            <select id="personas">
+              <option>1 persona</option>
+              <option>2 personas</option>
+              <option selected>3–4 personas</option>
+              <option>5–6 personas</option>
+              <option>Más de 6</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" required />
+          </div>
+          <div class="form-group">
+            <label for="hora">Hora preferida</label>
+            <select id="hora">
+              <option>13:00</option>
+              <option>13:30</option>
+              <option>14:00</option>
+              <option>14:30</option>
+              <option>20:30</option>
+              <option>21:00</option>
+              <option>21:30</option>
+              <option>22:00</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group full">
+          <label for="mensaje">Comentarios o peticiones especiales</label>
+          <textarea id="mensaje" rows="4" placeholder="Alergias, celebraciones especiales, menú degustación..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary full-width">Solicitar reserva →</button>
+        <p class="form-nota">Confirmaremos tu reserva por teléfono o email en menos de 24 horas.</p>
+      </form>
+
+      <!-- Mensaje de éxito oculto -->
+      <div class="form-success" id="formSuccess">
+        <span>✓</span>
+        <h3>¡Solicitud recibida!</h3>
+        <p>Te confirmaremos tu reserva en breve. ¡Hasta pronto!</p>
+      </div>
+    </div>
+
+    <!-- INFO CONTACTO -->
+    <div class="contacto-info">
+      <div class="info-block">
+        <span class="info-icon">📍</span>
+        <div>
+          <h3>Dirección</h3>
+          <p>Calle del Mercado, 12<br/>28012 Madrid</p>
+        </div>
+      </div>
+      <div class="info-block">
+        <span class="info-icon">📞</span>
+        <div>
+          <h3>Teléfono</h3>
+          <p><a href="tel:+34912345678">+34 912 345 678</a></p>
+        </div>
+      </div>
+      <div class="info-block">
+        <span class="info-icon">✉️</span>
+        <div>
+          <h3>Email</h3>
+          <p><a href="mailto:hola@labraseria.es">hola@labraseria.es</a></p>
+        </div>
+      </div>
+      <div class="info-block">
+        <span class="info-icon">🕐</span>
+        <div>
+          <h3>Horario</h3>
+          <p>Martes a Domingo<br/>Comidas: 13:00 – 16:00<br/>Cenas: 20:30 – 23:30<br/><em>Lunes cerrado</em></p>
+        </div>
+      </div>
+
+      <!-- MAPA PLACEHOLDER -->
+      <div class="mapa-placeholder">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.4!2d-3.7037!3d40.4168!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDI1JzAwLjUiTiAzwrA0MicxMy4zIlc!5e0!3m2!1ses!2ses!4v1620000000000"
+          width="100%"
+          height="220"
+          style="border:0; border-radius: 12px;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">La Brasería</div>
+    <p>Calle del Mercado, 12 — Madrid · <a href="tel:+34912345678">+34 912 345 678</a></p>
+    <p class="footer-horario">Mar–Dom: 13:00–16:00 · 20:30–23:30</p>
+    <nav class="footer-nav">
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <p class="footer-copy">© 2025 La Brasería. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

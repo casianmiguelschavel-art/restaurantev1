@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nosotros — La Brasería</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">La Brasería</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="nosotros.html" class="active">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <span class="section-tag">Quiénes somos</span>
+    <h1>Una historia de <em>pasión</em></h1>
+    <p>Más de 25 años cocinando con alma.</p>
+  </section>
+
+  <!-- HISTORIA -->
+  <section class="historia-section">
+    <div class="historia-text">
+      <span class="section-tag">Nuestros orígenes</span>
+      <h2>Todo empezó en <em>1998</em></h2>
+      <p>La Brasería nació del sueño de dos hermanos con raíces en un pequeño pueblo de la costa valenciana. Lo que empezó como un modesto local de 20 cubiertos hoy es uno de los restaurantes más reconocidos de Madrid.</p>
+      <p>Cada plato que sale de nuestra cocina lleva consigo el recuerdo de una abuela, el olor de un mercado de madrugada, la textura de un producto que no podemos imaginar substituir por nada del mundo.</p>
+    </div>
+    <div class="historia-img">
+      <img src="interior.jpg" alt="Interior del restaurante"/>
+    </div>
+  </section>
+
+  <!-- VALORES -->
+  <section class="valores-section">
+    <div class="section-header centered">
+      <span class="section-tag">Lo que nos mueve</span>
+      <h2>Nuestros <em>valores</em></h2>
+    </div>
+    <div class="valores-grid">
+      <div class="valor-card">
+        <span class="valor-num">01</span>
+        <h3>Producto de temporada</h3>
+        <p>Solo cocinamos con lo que la tierra da en cada momento del año. Sin atajos.</p>
+      </div>
+      <div class="valor-card">
+        <span class="valor-num">02</span>
+        <h3>Productores locales</h3>
+        <p>Trabajamos mano a mano con más de 20 productores de la región. Conocemos sus nombres y sus historias.</p>
+      </div>
+      <div class="valor-card">
+        <span class="valor-num">03</span>
+        <h3>Cocina sin trampa</h3>
+        <p>Sin potenciadores de sabor, sin precocinados. Todo elaborado en nuestra cocina, de principio a fin.</p>
+      </div>
+      <div class="valor-card">
+        <span class="valor-num">04</span>
+        <h3>Sostenibilidad</h3>
+        <p>Reducción de residuos, compostaje y packaging 100% biodegradable en todos nuestros servicios de take-away.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPO -->
+  <section class="equipo-section">
+    <div class="section-header centered">
+      <span class="section-tag">Las personas</span>
+      <h2>Nuestro <em>equipo</em></h2>
+    </div>
+    <div class="equipo-grid">
+      <div class="equipo-card">
+        <div class="equipo-avatar">👨‍🍳</div>
+        <h3>Carlos Montiel</h3>
+        <span class="equipo-rol">Chef Ejecutivo & Co-fundador</span>
+        <p>Formado en el Basque Culinary Center. 15 años de carrera en Madrid, París y Tokio.</p>
+      </div>
+      <div class="equipo-card">
+        <div class="equipo-avatar">👩‍🍳</div>
+        <h3>Ana Montiel</h3>
+        <span class="equipo-rol">Pastelera & Co-fundadora</span>
+        <p>Especialista en repostería creativa. Sus postres han sido portada de la revista Gastronome.</p>
+      </div>
+      <div class="equipo-card">
+        <div class="equipo-avatar">🍷</div>
+        <h3>Javier Ros</h3>
+        <span class="equipo-rol">Sumiller</span>
+        <p>Certificado por el Court of Master Sommeliers. Cuida nuestra bodega con más de 400 referencias.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECONOCIMIENTOS -->
+  <section class="reconocimientos">
+    <div class="section-header centered">
+      <span class="section-tag">Premios</span>
+      <h2>Reconocimientos</h2>
+    </div>
+    <div class="premios-list">
+      <div class="premio">
+        <span class="premio-icon">⭐</span>
+        <div>
+          <strong>Estrella Michelin 2023</strong>
+          <p>Guía Michelin España & Portugal</p>
+        </div>
+      </div>
+      <div class="premio">
+        <span class="premio-icon">🏆</span>
+        <div>
+          <strong>Mejor Restaurante de Madrid 2022</strong>
+          <p>Premios Gastronómicos de la Comunidad de Madrid</p>
+        </div>
+      </div>
+      <div class="premio">
+        <span class="premio-icon">🌿</span>
+        <div>
+          <strong>Sello Sostenible 2024</strong>
+          <p>Certificado por Green Restaurant Association</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">La Brasería</div>
+    <p>Calle del Mercado, 12 — Madrid · <a href="tel:+34912345678">+34 912 345 678</a></p>
+    <p class="footer-horario">Mar–Dom: 13:00–16:00 · 20:30–23:30</p>
+    <nav class="footer-nav">
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <p class="footer-copy">© 2025 La Brasería. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Brasería — Restaurante</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">La Brasería</div>
+    <nav>
+      <a href="index.html" class="active">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <img src="hero.jpg" alt="Restaurante" class="hero-img"/>
+    <div class="hero-content">
+      <span class="hero-tag">Desde 1998</span>
+      <h1>Una experiencia <em>que perdura</em></h1>
+      <p>Cocina de autor con raíces mediterráneas.<br/>Cada plato, una historia.</p>
+      <div class="hero-btns">
+        <a href="menu.html" class="btn-primary">Ver Menú</a>
+        <a href="contacto.html" class="btn-outline">Reservar Mesa</a>
+      </div>
+    </div>
+    <div class="hero-scroll">↓</div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="feature-item">
+      <span class="feature-icon">🌿</span>
+      <h3>Ingredientes frescos</h3>
+      <p>Seleccionados cada mañana en mercados locales.</p>
+    </div>
+    <div class="feature-item">
+      <span class="feature-icon">🍷</span>
+      <h3>Carta de vinos</h3>
+      <p>Más de 80 referencias nacionales e internacionales.</p>
+    </div>
+    <div class="feature-item">
+      <span class="feature-icon">👨‍🍳</span>
+      <h3>Chef premiado</h3>
+      <p>Reconocido con una estrella por la Guía Michelin 2023.</p>
+    </div>
+  </section>
+
+  <!-- PLATOS DESTACADOS -->
+  <section class="destacados">
+    <div class="section-header">
+      <span class="section-tag">Nuestra cocina</span>
+      <h2>Platos <em>imprescindibles</em></h2>
+    </div>
+    <div class="platos-grid">
+      <div class="plato-card">
+        <div class="plato-img-wrap">
+          <img src="plato1.jpg" alt="Plato 1"/>
+        </div>
+        <div class="plato-info">
+          <span class="plato-cat">Entrante</span>
+          <h3>Tataki de atún rojo</h3>
+          <p>Con aguacate, sésamo tostado y reducción de soja.</p>
+          <span class="plato-precio">18 €</span>
+        </div>
+      </div>
+      <div class="plato-card featured">
+        <div class="plato-img-wrap">
+          <img src="plato2.jpg" alt="Plato 2"/>
+          <span class="badge">⭐ Favorito</span>
+        </div>
+        <div class="plato-info">
+          <span class="plato-cat">Principal</span>
+          <h3>Pichón a la brasa</h3>
+          <p>Con puré de tubérculos, trufa y jugo de carne.</p>
+          <span class="plato-precio">32 €</span>
+        </div>
+      </div>
+      <div class="plato-card">
+        <div class="plato-img-wrap">
+          <img src="plato3.jpg" alt="Plato 3"/>
+        </div>
+        <div class="plato-info">
+          <span class="plato-cat">Postre</span>
+          <h3>Coulant de chocolate</h3>
+          <p>Con helado de vainilla bourbon y caramelo salado.</p>
+          <span class="plato-precio">10 €</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-cta">
+      <a href="menu.html" class="btn-primary">Ver carta completa</a>
+    </div>
+  </section>
+
+  <!-- INTERIOR -->
+  <section class="interior-section">
+    <div class="interior-img-wrap">
+      <img src="interior.jpg" alt="Interior del restaurante"/>
+    </div>
+    <div class="interior-text">
+      <span class="section-tag">El espacio</span>
+      <h2>Un ambiente <em>único</em></h2>
+      <p>Nuestro salón combina la calidez de la madera natural con la elegancia de los materiales contemporáneos. Diseñado para que cada visita sea una experiencia completa.</p>
+      <ul class="interior-list">
+        <li>✓ Salón principal para 60 comensales</li>
+        <li>✓ Terraza exterior climatizada</li>
+        <li>✓ Sala privada para eventos</li>
+        <li>✓ Barra de cócteles y aperitivos</li>
+      </ul>
+      <a href="contacto.html" class="btn-primary">Reservar ahora</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">La Brasería</div>
+    <p>Calle del Mercado, 12 — Madrid · <a href="tel:+34912345678">+34 912 345 678</a></p>
+    <p class="footer-horario">Mar–Dom: 13:00–16:00 · 20:30–23:30</p>
+    <nav class="footer-nav">
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <p class="footer-copy">© 2025 La Brasería. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

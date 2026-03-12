@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menú — La Brasería</title>
+  <link rel="stylesheet" href="estilos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">La Brasería</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="menu.html" class="active">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <span class="section-tag">Nuestra propuesta</span>
+    <h1>La <em>Carta</em></h1>
+    <p>Cocina mediterránea de autor. Temporada primavera–verano 2025.</p>
+  </section>
+
+  <!-- MENU TABS -->
+  <section class="menu-section">
+
+    <div class="menu-tabs">
+      <button class="tab-btn active" onclick="showTab('entrantes')">Entrantes</button>
+      <button class="tab-btn" onclick="showTab('principales')">Principales</button>
+      <button class="tab-btn" onclick="showTab('postres')">Postres</button>
+      <button class="tab-btn" onclick="showTab('bebidas')">Bebidas</button>
+    </div>
+
+    <!-- ENTRANTES -->
+    <div class="tab-content active" id="entrantes">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Tataki de atún rojo</h3>
+            <span class="precio">18 €</span>
+          </div>
+          <p>Aguacate cremoso, sésamo tostado y reducción de soja.</p>
+          <span class="tag">⭐ Favorito</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Burrata con tomate de temporada</h3>
+            <span class="precio">14 €</span>
+          </div>
+          <p>Tomate rama asado, albahaca fresca y aceite de trufa blanca.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Croquetas de jamón ibérico</h3>
+            <span class="precio">12 €</span>
+          </div>
+          <p>Bechamel cremosa, jamón pata negra 100%. (6 unidades)</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Gazpacho de remolacha</h3>
+            <span class="precio">10 €</span>
+          </div>
+          <p>Con crema ácida, eneldo y aceite de oliva virgen extra.</p>
+          <span class="tag tag-verde">🌿 Vegano</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Vieiras a la plancha</h3>
+            <span class="precio">22 €</span>
+          </div>
+          <p>Con puré de coliflor, panceta crujiente y manzana verde.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Foie mi-cuit</h3>
+            <span class="precio">20 €</span>
+          </div>
+          <p>Con brioche tostado, mermelada de higos y flor de sal.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRINCIPALES -->
+    <div class="tab-content" id="principales">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Pichón a la brasa</h3>
+            <span class="precio">32 €</span>
+          </div>
+          <p>Puré de tubérculos, trufa rallada y jugo de carne reducido.</p>
+          <span class="tag">⭐ Firma del chef</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Merluza de pincho al horno</h3>
+            <span class="precio">28 €</span>
+          </div>
+          <p>Con pil-pil de ajo negro, almejas y perejil fresco.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Entrecot de vaca rubia gallega</h3>
+            <span class="precio">36 €</span>
+          </div>
+          <p>Maduración 45 días, patatas bravas y chimichurri de la casa.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Risotto de setas y parmesano</h3>
+            <span class="precio">22 €</span>
+          </div>
+          <p>Setas de temporada, queso parmesano 24 meses y aceite de trufa.</p>
+          <span class="tag tag-verde">🌿 Vegetariano</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Lubina salvaje a la sal</h3>
+            <span class="precio">30 €</span>
+          </div>
+          <p>Con patata confitada, salsa verde y lima kaffir.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Cochinillo lechal al horno</h3>
+            <span class="precio">34 €</span>
+          </div>
+          <p>Con manzana caramelizada, cebolleta glaseada y puré de patata.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- POSTRES -->
+    <div class="tab-content" id="postres">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Coulant de chocolate negro</h3>
+            <span class="precio">10 €</span>
+          </div>
+          <p>Con helado de vainilla bourbon y caramelo salado.</p>
+          <span class="tag">⭐ Favorito</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Tarta de queso al horno</h3>
+            <span class="precio">9 €</span>
+          </div>
+          <p>Estilo vasco, cremosa, con coulis de frutos rojos.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Sorbete de limón y albahaca</h3>
+            <span class="precio">7 €</span>
+          </div>
+          <p>Refrescante, con toque de ginebra y menta fresca.</p>
+          <span class="tag tag-verde">🌿 Vegano</span>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Crema catalana flambeada</h3>
+            <span class="precio">8 €</span>
+          </div>
+          <p>Receta tradicional, naranja y canela, azúcar caramelizado al momento.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- BEBIDAS -->
+    <div class="tab-content" id="bebidas">
+      <div class="menu-grid">
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Vinos de la casa</h3>
+            <span class="precio">desde 4 €</span>
+          </div>
+          <p>Selección de tintos, blancos y rosados de cosecha propia.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Agua mineral</h3>
+            <span class="precio">2,50 €</span>
+          </div>
+          <p>Con o sin gas. 0,33 cl / 0,75 cl.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Cócteles de temporada</h3>
+            <span class="precio">desde 10 €</span>
+          </div>
+          <p>Pregunta a nuestro bartender por las creaciones del mes.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3>Café y digestivos</h3>
+            <span class="precio">desde 2 €</span>
+          </div>
+          <p>Espresso, cortado, americano. Selección de licores y whiskies premium.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- NOTA ALERGENOS -->
+  <div class="alergenos">
+    <p>⚠️ Si tienes alguna alergia o intolerancia alimentaria, comunícanoslo antes de pedir. Nuestro equipo te asesorará con mucho gusto.</p>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">La Brasería</div>
+    <p>Calle del Mercado, 12 — Madrid · <a href="tel:+34912345678">+34 912 345 678</a></p>
+    <p class="footer-horario">Mar–Dom: 13:00–16:00 · 20:30–23:30</p>
+    <nav class="footer-nav">
+      <a href="index.html">Inicio</a>
+      <a href="menu.html">Menú</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <p class="footer-copy">© 2025 La Brasería. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
